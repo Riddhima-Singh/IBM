@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JalSaathi</title>
+  </head>
+  <script>
+    window.watsonAssistantChatOptions = {
+      integrationID: "e70808b1-172d-45c6-895b-4f053ee766a9", // The ID of this integration.
+      region: "au-syd", // The region your integration is hosted in.
+      serviceInstanceID: "7363a02f-38c0-4636-9cca-07ae4cbd0f8c", // The ID of your service instance.
+      onLoad: async (instance) => {
+        await instance.render();
+      },
+    };
+    setTimeout(function () {
+      const t = document.createElement("script");
+      t.src =
+        "https://web-chat.global.assistant.watson.appdomain.cloud/versions/" +
+        (window.watsonAssistantChatOptions.clientVersion || "latest") +
+        "/WatsonAssistantChatEntry.js";
+      document.head.appendChild(t);
+    });
+  </script>
+  <body>
+    <h1>Welcome to JalSaathi</h1>
+    <p>Learn how to save water and improve sanitation.</p>
+  </body>
+</html>
